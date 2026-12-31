@@ -10,7 +10,7 @@ During medical emergencies, delays in requesting ambulances, locating available 
 
 ResQRoute aims to address these challenges through a centralized digital platform that helps manage emergency requests and ambulance coordination.
 
-## 💡 Proposed Solution
+##  Proposed Solution
 
 ResQRoute provides three connected portals:
 
