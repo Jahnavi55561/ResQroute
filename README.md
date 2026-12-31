@@ -1,6 +1,6 @@
 # 🚑 ResQRoute – Smart Emergency Response & Ambulance Tracking System
 
-**ResQRoute** is a web-based emergency response management prototype designed to streamline emergency requests, ambulance assignment, driver coordination, and live location tracking.
+**ResQRoute** is a web-based emergency response management prototype designed to streamline emergency requests, ambulance assignment,driver coordination, and live location tracking.
 
 The platform connects patients, administrators, and ambulance drivers through a centralized system to demonstrate a faster and more organized emergency response workflow.
 https://resqroute-kgsv.onrender.com/portals
